@@ -1,5 +1,5 @@
 **Issue:** Your Account is restricted due to your subscription limits. If you wish to upgrade your package or have any queries, contact us at support@jombay.com <br>
-**Type of Issue:** Operational <br>
+**Type of Issue:** Operational <br><br>
 **Resolution Applied:**<br>
 1. Check the subscriptions remaining and expiry date remaining in the concerned account. <br>
 2. Contact the concerned Psych/Sales person with the data gained in step 1. <br>
