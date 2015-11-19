@@ -1,5 +1,5 @@
 **Issue:** Dash character (-) is appearing in the Post Assessment guidelines.<br>
-**Type of Issue:** Operational Issue<br>
+**Type of Issue:** Operational Issue and Master Data Issue<br>
 
 **Resolution(s):**<br>
 1. Note down the trait(s) for which PAGL is not appearing or dash (-) character is appearing.<br>
