@@ -4,7 +4,7 @@
 **Resolution(s):**<br>
 There are two ways to do this.<br>
 (A) Change report Sections as per the requirement (Development or Recruitment) <br>
-1. Go to ".../edit" page of the assessment whore report type is to be changed<br>
+1. Go to ".../edit" page of the assessment whose report type is to be changed<br>
 2. Select proper sections and update the assessment <br>
 3. Regenerate the report and verify the reflected changes <br>
 (B) Change type of all candidates <br>
