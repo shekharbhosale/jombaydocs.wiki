@@ -3,7 +3,7 @@
 
 **Resolution(s):**<br>
 1. Get the information about the new Suitability Traits to be added to the system<br>
-2. Make sure the traits to be added to the system are already present on the system or they have similar **name** as existing traits.
+2. Make sure the traits to be added to the system are already present on the system or they have similar **name** as existing traits.<br>
 3. The google spreadsheet with required data should be formatted according to [this] (https://docs.google.com/a/jombay.com/spreadsheets/d/15OAL-ObJsQeZ5ylSn9rqmWXFJzcHlhH387DgFsxoOEw/edit?usp=drive_web) <br>
    1. Please take note of following things: <br>
 5. **uid** column value should be blank for new traits. 
