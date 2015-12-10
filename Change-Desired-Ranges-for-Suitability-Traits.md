@@ -2,7 +2,7 @@
 **Type of Issue** Operational Issue<br>
 
 **Resolution(s):**<br>
-1. Go to ".../norms" or ".../competency_norms" page of the assessment whore desired ranges are to be updated<br>
+1. Go to ".../norms" or ".../competency_norms" page of the assessment whose desired ranges are to be updated<br>
 2. Apply the changes to desired ranges and click on proceed<br>
 3. Regenerate the report and verify the reflected changes <br>
 
