@@ -11,3 +11,4 @@
 **Precautions:**<br>
 1. **Do not** reports until you get confirmation from Psych/Sales end.<br>
 2. Make sure you confirmation from Sales/Psychs regarding notifying the Report Receivers which we might have set for that assessment in the past<br>
+3. Most important thing is if number of reports to be regenerated exceeds 100 then please inform Technical Team (Engineers) about it beforehand.
